@@ -1,0 +1,89 @@
+{
+  "env": {
+    "node": true,
+    "commonjs": true,
+    "es2021": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": "latest"
+
+{
+  "env": {
+    "node": true,
+    "commonjs": true,
+    "es2021": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": "latest"
+>
+
+
+cat > .eslintrc.json << 'EOF'
+{
+  "env": {
+    "node": true,
+    "commonjs": true,
+    "es2021": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": "latest"
+  },
+  "rules": {
+    "indent": ["error", 2],
+    "linebreak-style": ["error", "windows"],
+    "quotes": ["error", "single"],
+    "semi": ["error", "always"],
+    "no-unused-vars": "warn",
+    "no-console": "off"
+  }
+}
+
+
+# index.js
+cat > index.js << 'EOF'
+const func = () => {
+  const sum = (a, b) => a + b;
+  let x = 10;
+  let y = 20;
+
+  console.log(sum(x, y)); // 30
+  debugger;
+  x = 20;
+  y = 30;
+
+  console.log(sum(x, y)); // 50
+
+cat > index.js << 'EOF'
+const func = () => {
+  const sum = (a, b) => a + b;
+  let x = 10;
+  let y = 20;
+
+  console.log(sum(x, y)); // 30
+  debugger;
+  x = 20;
+  y = 30;
+
+  console.log(sum(x, y)); // 50
+};
+
+func();
+# index.js
+cat > index.js << 'EOF'
+const func = () => {
+  const sum = (a, b) => a + b;
+  let x = 10;
+  let y = 20;
+
+  console.log(sum(x, y)); // 30
+  debugger;
+  x = 20;
+  y = 30;
+
+  console.log(sum(x, y)); // 50
+};
+
+func();
